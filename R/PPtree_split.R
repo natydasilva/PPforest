@@ -1,8 +1,6 @@
 #' Projection pursuit classification tree with random variable selection in each split
 #' 
 #' Find tree structure using  projection pursuit indices of classification in each split.
-#' @usage PPtree_split(form, data, PPmethod='LDA', 
-#' size.p=1,  lambda = 0.1,...) 
 #' @param form A character with the name of the class variable.
 #' @param data Data frame with the complete data set.
 #' @param PPmethod index to use for projection pursuit: 'LDA' and 'PDA'
